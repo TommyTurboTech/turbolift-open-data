@@ -1,0 +1,296 @@
+id,name,aliases,pattern,equipment,timed,bodyweight,assisted,per_hand,primary_muscles,secondary_muscles,body_part_credits
+barbell-bench-press,Barbell Bench Press,bench|bp|bench press|flat bench|barbell bench|bb bench|flat barbell press,horizontal_push,barbell,false,false,false,false,chest,front_delts|triceps,chest:1|shoulders:0.5|arms:0.5
+dumbbell-bench-press,Dumbbell Bench Press,db bench|dumbbell bench|dumbbell bench press|flat dumbbell press|db flat press|dumbbell flat bench,horizontal_push,dumbbell,false,false,false,true,chest,front_delts|triceps,chest:1|shoulders:0.5|arms:0.5
+incline-dumbbell-press,Incline Dumbbell Press,inclines|incline|incline press|incline db|incline dumbbell|incline db press|incline dumbbells|incline dumbbell press|incline bench press (dumbbell),horizontal_push,dumbbell,false,false,false,true,chest,front_delts|triceps,chest:1|shoulders:0.5|arms:0.5
+incline-barbell-bench-press,Incline Barbell Bench Press,incline bench|incline barbell|incline bp|incline barbell press|incline barbell bench,horizontal_push,barbell,false,false,false,false,chest,front_delts|triceps,chest:1|shoulders:0.5|arms:0.5
+decline-barbell-bench-press,Decline Barbell Bench Press,decline bench|decline press|decline barbell|decline barbell press|decline bp,horizontal_push,barbell,false,false,false,false,chest,front_delts|triceps,chest:1|shoulders:0.5|arms:0.5
+decline-dumbbell-press,Decline Dumbbell Press,decline dumbbell|decline db press|decline dumbbell press|decline db|decline bench press (dumbbell),horizontal_push,dumbbell,false,false,false,true,chest,front_delts|triceps,chest:1|shoulders:0.5|arms:0.5
+machine-chest-press,Machine Chest Press,chest press|machine chest press|chest press machine|machine bench|seated chest press|leverage chest press,horizontal_push,machine,false,false,false,false,chest,front_delts|triceps,chest:1|shoulders:0.5|arms:0.5
+incline-machine-press,Incline Machine Press,incline machine|incline machine press|incline chest press|incline machine chest press,horizontal_push,machine,false,false,false,false,chest,front_delts|triceps,chest:1|shoulders:0.5|arms:0.5
+decline-machine-press,Decline Machine Press,decline machine press|decline chest press|decline machine,horizontal_push,machine,false,false,false,false,chest,front_delts|triceps,chest:1|shoulders:0.5|arms:0.5
+smith-bench-press,Smith Machine Bench Press,smith bench|smith bench press|smith machine bench|smith flat bench,horizontal_push,machine,false,false,false,false,chest,front_delts|triceps,chest:1|shoulders:0.5|arms:0.5
+smith-incline-bench-press,Smith Machine Incline Bench Press,smith incline|smith incline bench|smith incline press|smith incline bench press,horizontal_push,machine,false,false,false,false,chest,front_delts|triceps,chest:1|shoulders:0.5|arms:0.5
+close-grip-bench-press,Close-Grip Bench Press,cgbp|close grip bench|close grip press|cgb|close grip bench press|narrow grip bench,horizontal_push,barbell,false,false,false,false,triceps|chest,front_delts,chest:1|shoulders:0.5|arms:1
+barbell-floor-press,Barbell Floor Press,floor press|barbell floor press|bb floor press,horizontal_push,barbell,false,false,false,false,chest,triceps|front_delts,chest:1|shoulders:0.5|arms:0.5
+dumbbell-floor-press,Dumbbell Floor Press,db floor press|dumbbell floor press,horizontal_push,dumbbell,false,false,false,true,chest,triceps|front_delts,chest:1|shoulders:0.5|arms:0.5
+push-up,Push-Up,pushup|push up|push ups|press up|press ups|pushups,horizontal_push,bodyweight,false,true,false,false,chest,front_delts|triceps,chest:1|shoulders:0.5|arms:0.5
+diamond-push-up,Diamond Push-Up,diamond push up|diamond pushup|triangle push up|diamond push ups,horizontal_push,bodyweight,false,true,false,false,triceps,chest|front_delts,chest:0.5|shoulders:0.5|arms:1
+feet-elevated-push-up,Feet-Elevated Push-Up,decline push up|feet elevated push up|feet up push up|elevated push up,horizontal_push,bodyweight,false,true,false,false,chest,front_delts|triceps,chest:1|shoulders:0.5|arms:0.5
+weighted-push-up,Weighted Push-Up,weighted push up|weighted pushup|weighted push ups,horizontal_push,bodyweight,false,true,false,false,chest,front_delts|triceps,chest:1|shoulders:0.5|arms:0.5
+dip,Dip,dips|chest dip|parallel bar dip|bar dip|chest dips,horizontal_push,bodyweight,false,true,false,false,chest|triceps,front_delts,chest:1|shoulders:0.5|arms:1
+assisted-dip,Assisted Dip,assisted dip|assisted dips|assisted chest dip|chest dip assisted|dip assisted|gravitron dip|assisted dip machine,horizontal_push,machine,false,true,true,false,chest|triceps,front_delts,chest:1|shoulders:0.5|arms:1
+bench-dip,Bench Dip,bench dips|tricep bench dip|triceps bench dip,horizontal_push,bodyweight,false,true,false,false,triceps,chest|front_delts,chest:0.5|shoulders:0.5|arms:1
+ring-dip,Ring Dip,ring dip|ring dips,horizontal_push,bodyweight,false,true,false,false,chest|triceps,front_delts,chest:1|shoulders:0.5|arms:1
+seated-dip-machine,Seated Dip Machine,seated dip|machine dip|dip machine|seated dip machine|chest dip machine,horizontal_push,machine,false,false,false,false,triceps|chest,front_delts,chest:1|shoulders:0.5|arms:1
+dumbbell-fly,Dumbbell Fly,db fly|dumbbell fly|dumbbell flye|chest fly|db flye|fly|flyes|flys,isolation_upper,dumbbell,false,false,false,true,chest,front_delts,chest:1|shoulders:0.5
+incline-dumbbell-fly,Incline Dumbbell Fly,incline fly|incline db fly|incline dumbbell fly|incline flye|incline chest fly (dumbbell),isolation_upper,dumbbell,false,false,false,true,chest,front_delts,chest:1|shoulders:0.5
+cable-fly,Cable Fly,cable fly|cable flye|cable crossover|cable crossovers|standing cable fly|cable fly crossovers,isolation_upper,cable,false,false,false,false,chest,front_delts,chest:1|shoulders:0.5
+high-to-low-cable-fly,High-to-Low Cable Fly,high cable fly|high to low fly|high to low cable fly,isolation_upper,cable,false,false,false,false,chest,front_delts,chest:1|shoulders:0.5
+low-to-high-cable-fly,Low-to-High Cable Fly,low cable fly|low to high fly|low to high cable fly,isolation_upper,cable,false,false,false,false,chest,front_delts,chest:1|shoulders:0.5
+pec-deck,Pec Deck,pec deck|pec deck fly|machine fly|chest fly machine|peck deck|pec dec|peck dec,isolation_upper,machine,false,false,false,false,chest,front_delts,chest:1|shoulders:0.5
+dumbbell-squeeze-press,Dumbbell Squeeze Press,squeeze press|crush press|dumbbell squeeze press,horizontal_push,dumbbell,false,false,false,true,chest,triceps|front_delts,chest:1|shoulders:0.5|arms:0.5
+dumbbell-hex-press,Dumbbell Hex Press,hex press|dumbbell hex press,horizontal_push,dumbbell,false,false,false,true,chest,triceps,chest:1|arms:0.5
+landmine-press,Landmine Press,landmine press|landmine chest press|single arm landmine press,horizontal_push,barbell,false,false,false,false,chest|front_delts,triceps,chest:1|shoulders:1|arms:0.5
+kettlebell-floor-press,Kettlebell Floor Press,kb floor press|kettlebell floor press|kettlebell chest press,horizontal_push,kettlebell,false,false,false,false,chest,triceps|front_delts,chest:1|shoulders:0.5|arms:0.5
+band-chest-press,Band Chest Press,band chest press|band press|band bench|resistance band chest press,horizontal_push,band,false,false,false,false,chest,front_delts|triceps,chest:1|shoulders:0.5|arms:0.5
+pull-up,Pull-Up,pullup|pull up|pull ups|pullups|pull-ups,vertical_pull,bodyweight,false,true,false,false,lats,biceps|upper_back|rear_delts,back:1|shoulders:0.5|arms:0.5
+chin-up,Chin-Up,chinup|chin up|chins|chinups|chin ups|chin,vertical_pull,bodyweight,false,true,false,false,lats|biceps,upper_back,back:1|arms:1
+neutral-grip-pull-up,Neutral-Grip Pull-Up,neutral pull up|neutral grip pullup|parallel pull up|neutral grip chin,vertical_pull,bodyweight,false,true,false,false,lats,biceps|upper_back,back:1|arms:0.5
+weighted-pull-up,Weighted Pull-Up,weighted pull up|weighted pullup|weighted pull ups,vertical_pull,bodyweight,false,true,false,false,lats,biceps|upper_back|rear_delts,back:1|shoulders:0.5|arms:0.5
+weighted-chin-up,Weighted Chin-Up,weighted chin up|weighted chins|weighted chinup,vertical_pull,bodyweight,false,true,false,false,lats|biceps,upper_back,back:1|arms:1
+assisted-pull-up,Assisted Pull-Up,assisted pull up|assisted pullup|assisted pull ups|pull up assisted|gravitron|pull up machine,vertical_pull,machine,false,true,true,false,lats,biceps|upper_back,back:1|arms:0.5
+band-assisted-pull-up,Band-Assisted Pull-Up,band assisted pull up|pull up with band|band pull up assist,vertical_pull,band,false,true,true,false,lats,biceps|upper_back,back:1|arms:0.5
+lat-pulldown,Lat Pulldown,lat pull|lat pulldown|lat pull down|pulldown|lat pull-down|cable lat pulldown,vertical_pull,cable,false,false,false,false,lats,biceps|upper_back|rear_delts,back:1|shoulders:0.5|arms:0.5
+wide-grip-lat-pulldown,Wide-Grip Lat Pulldown,wide grip lat pull|wide pulldown|wide grip pulldown|wide grip lat pulldown,vertical_pull,cable,false,false,false,false,lats,biceps|upper_back|rear_delts,back:1|shoulders:0.5|arms:0.5
+reverse-grip-lat-pulldown,Reverse-Grip Lat Pulldown,reverse grip pulldown|underhand pulldown|supinated pulldown|reverse lat pull,vertical_pull,cable,false,false,false,false,lats,biceps|upper_back,back:1|arms:0.5
+neutral-grip-lat-pulldown,Neutral-Grip Lat Pulldown,neutral grip pulldown|parallel pulldown|v bar pulldown|close grip pulldown,vertical_pull,cable,false,false,false,false,lats,biceps|upper_back,back:1|arms:0.5
+straight-arm-pulldown,Straight-Arm Pulldown,straight arm pulldown|stiff arm pulldown|straight arm lat pull|lat prayer,vertical_pull,cable,false,false,false,false,lats,triceps|rear_delts,back:1|shoulders:0.5|arms:0.5
+behind-neck-lat-pulldown,Behind-the-Neck Lat Pulldown,behind the neck pulldown|btn pulldown|behind neck pulldown,vertical_pull,cable,false,false,false,false,lats,upper_back|biceps,back:1|arms:0.5
+plate-loaded-lat-pulldown,Plate-Loaded Lat Pulldown,plate loaded pulldown|iso lateral pulldown|plate loaded lat pull|lat pulldown (machine),vertical_pull,machine,false,false,false,false,lats,biceps|upper_back,back:1|arms:0.5
+barbell-row,Barbell Bent-Over Row,rows|row|barbell row|bb row|bent over row|bent over rows|bb bent over row,horizontal_pull,barbell,false,false,false,false,lats|upper_back,biceps|rear_delts|lower_back,back:1|shoulders:0.5|arms:0.5
+pendlay-row,Pendlay Row,pendlay|pendlay row|pendlay rows,horizontal_pull,barbell,false,false,false,false,lats|upper_back,biceps|rear_delts|lower_back,back:1|shoulders:0.5|arms:0.5
+yates-row,Yates Row,yates row|yates rows|underhand barbell row,horizontal_pull,barbell,false,false,false,false,lats|upper_back,biceps|rear_delts,back:1|shoulders:0.5|arms:0.5
+dumbbell-row,Dumbbell Row,db row|dumbbell row|one arm row|single arm row|single arm dumbbell row|one arm dumbbell row|bent over row (dumbbell),horizontal_pull,dumbbell,false,false,false,true,lats|upper_back,biceps|rear_delts,back:1|shoulders:0.5|arms:0.5
+chest-supported-dumbbell-row,Chest-Supported Dumbbell Row,chest supported db row|db chest supported row|helms row|chest supported dumbbell row,horizontal_pull,dumbbell,false,false,false,true,lats|upper_back,biceps|rear_delts,back:1|shoulders:0.5|arms:0.5
+seated-cable-row,Seated Cable Row,cable row|seated cable row|cable rows|low row|seated row cable,horizontal_pull,cable,false,false,false,false,lats|upper_back,biceps|rear_delts,back:1|shoulders:0.5|arms:0.5
+machine-row,Machine Row,machine row|seated machine row|plate loaded row|iso row|hammer strength row,horizontal_pull,machine,false,false,false,false,lats|upper_back,biceps|rear_delts,back:1|shoulders:0.5|arms:0.5
+chest-supported-machine-row,Chest-Supported Machine Row,chest supported row|chest supported machine row|machine chest supported row,horizontal_pull,machine,false,false,false,false,lats|upper_back,biceps|rear_delts,back:1|shoulders:0.5|arms:0.5
+t-bar-row,T-Bar Row,t bar row|t-bar row|t bar rows|tbar row,horizontal_pull,barbell,false,false,false,false,lats|upper_back,biceps|rear_delts,back:1|shoulders:0.5|arms:0.5
+meadows-row,Meadows Row,meadows row|meadows rows|landmine row,horizontal_pull,barbell,false,false,false,false,lats,upper_back|biceps|rear_delts,back:1|shoulders:0.5|arms:0.5
+seal-row,Seal Row,seal row|seal rows,horizontal_pull,barbell,false,false,false,false,lats|upper_back,biceps|rear_delts,back:1|shoulders:0.5|arms:0.5
+smith-row,Smith Machine Row,smith row|smith machine row|smith bent over row,horizontal_pull,machine,false,false,false,false,lats|upper_back,biceps|rear_delts,back:1|shoulders:0.5|arms:0.5
+inverted-row,Inverted Row,inverted row|bodyweight row|australian pull up|inverted rows,horizontal_pull,bodyweight,false,true,false,false,lats|upper_back,biceps|rear_delts,back:1|shoulders:0.5|arms:0.5
+ring-row,Ring Row,ring row|ring rows,horizontal_pull,bodyweight,false,true,false,false,lats|upper_back,biceps|rear_delts,back:1|shoulders:0.5|arms:0.5
+single-arm-cable-row,Single-Arm Cable Row,single arm cable row|one arm cable row|cable one arm row,horizontal_pull,cable,false,false,false,false,lats|upper_back,biceps|rear_delts,back:1|shoulders:0.5|arms:0.5
+band-row,Band Row,band row|band rows|resistance band row,horizontal_pull,band,false,false,false,false,lats|upper_back,biceps|rear_delts,back:1|shoulders:0.5|arms:0.5
+kettlebell-row,Kettlebell Row,kb row|kettlebell row,horizontal_pull,kettlebell,false,false,false,false,lats|upper_back,biceps|rear_delts,back:1|shoulders:0.5|arms:0.5
+muscle-up,Muscle-Up,muscle up|muscle ups|muscleup|bar muscle up,vertical_pull,bodyweight,false,true,false,false,lats|triceps,chest|biceps|front_delts,chest:0.5|back:1|shoulders:0.5|arms:1
+dumbbell-pullover,Dumbbell Pullover,pullover|db pullover|dumbbell pullover|dumbbell pull over,vertical_pull,dumbbell,false,false,false,false,lats|chest,triceps,chest:1|back:1|arms:0.5
+face-pull,Face Pull,face pull|face pulls|facepull|facepulls|cable face pull,horizontal_pull,cable,false,false,false,false,rear_delts,upper_back|traps,back:0.5|shoulders:1
+band-pull-apart,Band Pull-Apart,band pull apart|pull apart|pull aparts|band pull aparts,horizontal_pull,band,false,false,false,false,rear_delts,upper_back,back:0.5|shoulders:1
+band-face-pull,Band Face Pull,band face pull|band face pulls,horizontal_pull,band,false,false,false,false,rear_delts,upper_back,back:0.5|shoulders:1
+barbell-shrug,Barbell Shrug,shrugs|shrug|barbell shrug|bb shrug|barbell shrugs,isolation_upper,barbell,false,false,false,false,traps,,back:1
+dumbbell-shrug,Dumbbell Shrug,db shrug|dumbbell shrug|dumbbell shrugs|db shrugs,isolation_upper,dumbbell,false,false,false,true,traps,,back:1
+machine-shrug,Machine Shrug,machine shrug|shrug machine|machine shrugs,isolation_upper,machine,false,false,false,false,traps,,back:1
+deadlift,Deadlift,deadlift|dead lift|deadlifts|conventional deadlift|dl,hinge,barbell,false,false,false,false,glutes|hamstrings|lower_back,quads|traps|forearms|lats,back:1|arms:0.5|quads:0.5|hamstrings:1|glutes:1
+sumo-deadlift,Sumo Deadlift,sumo deadlift|sumo dead lift|sumo dl|sumo deadlifts,hinge,barbell,false,false,false,false,glutes|quads|adductors,hamstrings|lower_back|traps,back:0.5|quads:1|hamstrings:0.5|glutes:1
+romanian-deadlift,Romanian Deadlift,rdl|rdls|romanian deadlift|romanian dead lift|barbell rdl,hinge,barbell,false,false,false,false,hamstrings|glutes,lower_back,back:0.5|hamstrings:1|glutes:1
+dumbbell-romanian-deadlift,Dumbbell Romanian Deadlift,db rdl|dumbbell rdl|dumbbell romanian deadlift|db romanian deadlift,hinge,dumbbell,false,false,false,true,hamstrings|glutes,lower_back,back:0.5|hamstrings:1|glutes:1
+single-leg-romanian-deadlift,Single-Leg Romanian Deadlift,single leg rdl|sl rdl|one leg rdl|single leg romanian deadlift,hinge,dumbbell,false,false,false,true,hamstrings|glutes,lower_back,back:0.5|hamstrings:1|glutes:1
+stiff-leg-deadlift,Stiff-Leg Deadlift,sldl|stiff leg deadlift|stiff legged deadlift|straight leg deadlift,hinge,barbell,false,false,false,false,hamstrings,glutes|lower_back,back:0.5|hamstrings:1|glutes:0.5
+trap-bar-deadlift,Trap-Bar Deadlift,trap bar deadlift|hex bar deadlift|trap bar dl,hinge,barbell,false,false,false,false,quads|glutes,hamstrings|traps|lower_back,back:0.5|quads:1|hamstrings:0.5|glutes:1
+snatch-grip-deadlift,Snatch-Grip Deadlift,snatch grip deadlift|snatch grip dl,hinge,barbell,false,false,false,false,glutes|hamstrings|upper_back,lower_back|traps|quads,back:1|quads:0.5|hamstrings:1|glutes:1
+deficit-deadlift,Deficit Deadlift,deficit deadlift|deficit dl|deficit pull,hinge,barbell,false,false,false,false,glutes|hamstrings|lower_back,quads|traps,back:1|quads:0.5|hamstrings:1|glutes:1
+rack-pull,Rack Pull,rack pull|rack pulls|rack deadlift,hinge,barbell,false,false,false,false,lower_back|glutes|traps,hamstrings|forearms,back:1|arms:0.5|hamstrings:0.5|glutes:1
+dumbbell-deadlift,Dumbbell Deadlift,db deadlift|dumbbell deadlift,hinge,dumbbell,false,false,false,true,glutes|hamstrings|lower_back,quads,back:1|quads:0.5|hamstrings:1|glutes:1
+kettlebell-deadlift,Kettlebell Deadlift,kb deadlift|kettlebell deadlift,hinge,kettlebell,false,false,false,false,glutes|hamstrings,lower_back|quads,back:0.5|quads:0.5|hamstrings:1|glutes:1
+kettlebell-romanian-deadlift,Kettlebell Romanian Deadlift,kb rdl|kettlebell rdl|kettlebell romanian deadlift,hinge,kettlebell,false,false,false,false,hamstrings|glutes,lower_back,back:0.5|hamstrings:1|glutes:1
+kettlebell-sumo-deadlift,Kettlebell Sumo Deadlift,kb sumo deadlift|kettlebell sumo deadlift,hinge,kettlebell,false,false,false,false,glutes|adductors|quads,hamstrings,quads:1|hamstrings:0.5|glutes:1
+smith-romanian-deadlift,Smith Machine Romanian Deadlift,smith rdl|smith romanian deadlift,hinge,machine,false,false,false,false,hamstrings|glutes,lower_back,back:0.5|hamstrings:1|glutes:1
+band-romanian-deadlift,Band Romanian Deadlift,band rdl|band romanian deadlift,hinge,band,false,false,false,false,hamstrings|glutes,,hamstrings:1|glutes:1
+good-morning,Good Morning,good morning|good mornings,hinge,barbell,false,false,false,false,hamstrings|glutes|lower_back,,back:1|hamstrings:1|glutes:1
+band-good-morning,Band Good Morning,band good morning|band good mornings,hinge,band,false,false,false,false,hamstrings|glutes,lower_back,back:0.5|hamstrings:1|glutes:1
+barbell-hip-thrust,Barbell Hip Thrust,hip thrust|hip thrusts|barbell hip thrust|bb hip thrust,hinge,barbell,false,false,false,false,glutes,hamstrings,hamstrings:0.5|glutes:1
+dumbbell-hip-thrust,Dumbbell Hip Thrust,db hip thrust|dumbbell hip thrust,hinge,dumbbell,false,false,false,false,glutes,hamstrings,hamstrings:0.5|glutes:1
+machine-hip-thrust,Machine Hip Thrust,machine hip thrust|glute drive|hip thrust machine,hinge,machine,false,false,false,false,glutes,hamstrings,hamstrings:0.5|glutes:1
+band-hip-thrust,Band Hip Thrust,band hip thrust|band glute bridge,hinge,band,false,false,false,false,glutes,hamstrings,hamstrings:0.5|glutes:1
+glute-bridge,Glute Bridge,glute bridge|glute bridges|bodyweight hip thrust,hinge,bodyweight,false,true,false,false,glutes,hamstrings,hamstrings:0.5|glutes:1
+single-leg-glute-bridge,Single-Leg Glute Bridge,single leg glute bridge|one leg glute bridge,hinge,bodyweight,false,true,false,false,glutes,hamstrings,hamstrings:0.5|glutes:1
+single-leg-hip-thrust,Single-Leg Hip Thrust,single leg hip thrust|one leg hip thrust,hinge,bodyweight,false,true,false,false,glutes,hamstrings,hamstrings:0.5|glutes:1
+cable-pull-through,Cable Pull-Through,pull through|pull throughs|cable pull through,hinge,cable,false,false,false,false,glutes,hamstrings,hamstrings:0.5|glutes:1
+kettlebell-swing,Kettlebell Swing,swing|swings|kb swing|kettlebell swing|russian swing|kb swings,hinge,kettlebell,false,false,false,false,glutes|hamstrings,lower_back|forearms,back:0.5|arms:0.5|hamstrings:1|glutes:1
+back-extension,Back Extension,back extension|hyperextension|hyper|hypers|back extensions|45 back extension,hinge,bodyweight,false,true,false,false,lower_back,glutes|hamstrings,back:1|hamstrings:0.5|glutes:0.5
+reverse-hyperextension,Reverse Hyperextension,reverse hyper|reverse hyperextension|reverse hypers,hinge,machine,false,false,false,false,glutes|hamstrings,lower_back,back:0.5|hamstrings:1|glutes:1
+superman,Superman,superman|supermans|supermen,hinge,bodyweight,false,true,false,false,lower_back,glutes,back:1|glutes:0.5
+nordic-hamstring-curl,Nordic Hamstring Curl,nordic|nordics|nordic curl|nordic hamstring curl|nordic ham curl,isolation_lower,bodyweight,false,true,false,false,hamstrings,,hamstrings:1
+lying-leg-curl,Lying Leg Curl,leg curl|leg curls|lying leg curl|prone leg curl|hamstring curl,isolation_lower,machine,false,false,false,false,hamstrings,,hamstrings:1
+seated-leg-curl,Seated Leg Curl,seated leg curl|seated hamstring curl|sitting leg curl,isolation_lower,machine,false,false,false,false,hamstrings,,hamstrings:1
+standing-leg-curl,Standing Leg Curl,standing leg curl|single leg curl,isolation_lower,machine,false,false,false,false,hamstrings,,hamstrings:1
+band-leg-curl,Band Leg Curl,band leg curl|band hamstring curl,isolation_lower,band,false,false,false,false,hamstrings,,hamstrings:1
+glute-ham-raise,Glute-Ham Raise,ghr|ghd|glute ham raise|glute ham raises,hinge,bodyweight,false,true,false,false,hamstrings|glutes,lower_back,back:0.5|hamstrings:1|glutes:1
+power-clean,Power Clean,power clean|power cleans,hinge,barbell,false,false,false,false,glutes|hamstrings|traps,quads|lower_back|forearms,back:1|arms:0.5|quads:0.5|hamstrings:1|glutes:1
+hang-clean,Hang Clean,hang clean|hang cleans,hinge,barbell,false,false,false,false,glutes|hamstrings|traps,quads|forearms,back:1|arms:0.5|quads:0.5|hamstrings:1|glutes:1
+kettlebell-clean,Kettlebell Clean,kb clean|kettlebell clean,hinge,kettlebell,false,false,false,false,glutes|hamstrings,traps|forearms|front_delts,back:0.5|shoulders:0.5|arms:0.5|hamstrings:1|glutes:1
+kettlebell-snatch,Kettlebell Snatch,kb snatch|kettlebell snatch,hinge,kettlebell,false,false,false,false,glutes|hamstrings|traps,front_delts|forearms,back:1|shoulders:0.5|arms:0.5|hamstrings:1|glutes:1
+clean-and-press,Clean and Press,clean and press|clean & press|clean and press barbell,hinge,barbell,false,false,false,false,glutes|hamstrings|front_delts,quads|triceps|traps,back:0.5|shoulders:1|arms:0.5|quads:0.5|hamstrings:1|glutes:1
+barbell-overhead-press,Barbell Overhead Press,ohp|overhead press|military press|military|barbell shoulder press|standing press|strict press|bb ohp,vertical_push,barbell,false,false,false,false,front_delts,triceps|side_delts,shoulders:1|arms:0.5
+seated-barbell-overhead-press,Seated Barbell Overhead Press,seated ohp|seated overhead press|seated barbell press|seated military press,vertical_push,barbell,false,false,false,false,front_delts,triceps|side_delts,shoulders:1|arms:0.5
+dumbbell-shoulder-press,Dumbbell Shoulder Press,shoulder press|db shoulder press|dumbbell shoulder press|seated dumbbell press|db ohp|dumbbell ohp|seated db press,vertical_push,dumbbell,false,false,false,true,front_delts,triceps|side_delts,shoulders:1|arms:0.5
+standing-dumbbell-shoulder-press,Standing Dumbbell Shoulder Press,standing db press|standing dumbbell press|standing dumbbell shoulder press|standing db shoulder press,vertical_push,dumbbell,false,false,false,true,front_delts,triceps|side_delts,shoulders:1|arms:0.5
+arnold-press,Arnold Press,arnold press|arnold presses|arnolds|arnold,vertical_push,dumbbell,false,false,false,true,front_delts,side_delts|triceps,shoulders:1|arms:0.5
+machine-shoulder-press,Machine Shoulder Press,machine shoulder press|shoulder press machine|machine ohp,vertical_push,machine,false,false,false,false,front_delts,triceps|side_delts,shoulders:1|arms:0.5
+smith-overhead-press,Smith Machine Overhead Press,smith press|smith ohp|smith shoulder press|smith overhead press,vertical_push,machine,false,false,false,false,front_delts,triceps|side_delts,shoulders:1|arms:0.5
+push-press,Push Press,push press|push presses|barbell push press,vertical_push,barbell,false,false,false,false,front_delts,triceps|quads|side_delts,shoulders:1|arms:0.5|quads:0.5
+dumbbell-push-press,Dumbbell Push Press,db push press|dumbbell push press,vertical_push,dumbbell,false,false,false,true,front_delts,triceps|quads,shoulders:1|arms:0.5|quads:0.5
+kettlebell-press,Kettlebell Press,kb press|kettlebell press|kettlebell shoulder press,vertical_push,kettlebell,false,false,false,false,front_delts,triceps|side_delts,shoulders:1|arms:0.5
+band-overhead-press,Band Overhead Press,band overhead press|band shoulder press|band ohp,vertical_push,band,false,false,false,false,front_delts,triceps,shoulders:1|arms:0.5
+z-press,Z-Press,z press|z-press|z press overhead,vertical_push,barbell,false,false,false,false,front_delts,triceps|abs,shoulders:1|arms:0.5|core:0.5
+behind-neck-press,Behind-the-Neck Press,behind the neck press|btn press|behind neck press,vertical_push,barbell,false,false,false,false,front_delts|side_delts,triceps,shoulders:1|arms:0.5
+dumbbell-lateral-raise,Dumbbell Lateral Raise,lateral raise|lateral raises|lat raise|side raise|laterals|db lateral raise|dumbbell lateral raise|side lateral,isolation_upper,dumbbell,false,false,false,true,side_delts,traps,back:0.5|shoulders:1
+cable-lateral-raise,Cable Lateral Raise,cable lateral raise|cable side raise|cable laterals,isolation_upper,cable,false,false,false,false,side_delts,traps,back:0.5|shoulders:1
+machine-lateral-raise,Machine Lateral Raise,machine lateral raise|lateral raise machine|side delt machine,isolation_upper,machine,false,false,false,false,side_delts,traps,back:0.5|shoulders:1
+band-lateral-raise,Band Lateral Raise,band lateral raise|band side raise,isolation_upper,band,false,false,false,false,side_delts,,shoulders:1
+barbell-upright-row,Barbell Upright Row,upright row|upright rows|barbell upright row,isolation_upper,barbell,false,false,false,false,side_delts|traps,biceps,back:1|shoulders:1|arms:0.5
+dumbbell-upright-row,Dumbbell Upright Row,db upright row|dumbbell upright row,isolation_upper,dumbbell,false,false,false,true,side_delts|traps,biceps,back:1|shoulders:1|arms:0.5
+cable-upright-row,Cable Upright Row,cable upright row,isolation_upper,cable,false,false,false,false,side_delts|traps,biceps,back:1|shoulders:1|arms:0.5
+dumbbell-front-raise,Dumbbell Front Raise,front raise|front raises|db front raise|dumbbell front raise,isolation_upper,dumbbell,false,false,false,true,front_delts,,shoulders:1
+cable-front-raise,Cable Front Raise,cable front raise,isolation_upper,cable,false,false,false,false,front_delts,,shoulders:1
+barbell-front-raise,Barbell Front Raise,barbell front raise|bb front raise,isolation_upper,barbell,false,false,false,false,front_delts,,shoulders:1
+dumbbell-rear-delt-fly,Dumbbell Rear Delt Fly,rear delt fly|reverse fly|bent over fly|bent over lateral raise|rear delt raise|db reverse fly,isolation_upper,dumbbell,false,false,false,true,rear_delts,upper_back,back:0.5|shoulders:1
+reverse-pec-deck,Reverse Pec Deck,reverse pec deck|reverse fly machine|rear delt machine|machine reverse fly|reverse peck deck,isolation_upper,machine,false,false,false,false,rear_delts,upper_back,back:0.5|shoulders:1
+cable-rear-delt-fly,Cable Rear Delt Fly,cable rear delt fly|cable reverse fly|reverse cable fly,isolation_upper,cable,false,false,false,false,rear_delts,upper_back,back:0.5|shoulders:1
+dumbbell-y-raise,Dumbbell Y Raise,y raise|y raises|dumbbell y raise,isolation_upper,dumbbell,false,false,false,true,rear_delts|traps,upper_back,back:1|shoulders:1
+pike-push-up,Pike Push-Up,pike push up|pike pushup|pike push ups,vertical_push,bodyweight,false,true,false,false,front_delts,triceps|side_delts,shoulders:1|arms:0.5
+handstand-push-up,Handstand Push-Up,handstand push up|hspu|handstand pushup,vertical_push,bodyweight,false,true,false,false,front_delts,triceps|side_delts,shoulders:1|arms:0.5
+cable-external-rotation,Cable External Rotation,cable external rotation|cable rotator cuff,isolation_upper,cable,false,false,false,false,rear_delts,,shoulders:1
+band-external-rotation,Band External Rotation,external rotation|band external rotation|rotator cuff external rotation,isolation_upper,band,false,false,false,false,rear_delts,,shoulders:1
+ez-bar-curl,EZ-Bar Curl,ez bar curl|ez curl|ez bar curls|easy bar curl,isolation_upper,barbell,false,false,false,false,biceps,forearms,arms:1
+barbell-curl,Barbell Curl,barbell curl|bb curl|straight bar curl|barbell curls|bicep curl (barbell),isolation_upper,barbell,false,false,false,false,biceps,forearms,arms:1
+dumbbell-curl,Dumbbell Curl,curls|curl|db curl|dumbbell curl|dumbbell curls|bicep curl|biceps curl|alternating curl,isolation_upper,dumbbell,false,false,false,true,biceps,forearms,arms:1
+hammer-curl,Hammer Curl,hammers|hammer curl|hammer curls|db hammer curl|hammer,isolation_upper,dumbbell,false,false,false,true,biceps|forearms,,arms:1
+incline-dumbbell-curl,Incline Dumbbell Curl,incline curl|incline db curl|incline dumbbell curl,isolation_upper,dumbbell,false,false,false,true,biceps,forearms,arms:1
+concentration-curl,Concentration Curl,concentration curl|concentration curls,isolation_upper,dumbbell,false,false,false,true,biceps,,arms:1
+ez-bar-preacher-curl,EZ-Bar Preacher Curl,preacher curl|preacher curls|preacher|ez preacher curl,isolation_upper,barbell,false,false,false,false,biceps,forearms,arms:1
+machine-preacher-curl,Machine Preacher Curl,machine preacher|preacher machine|machine curl|preacher curl machine,isolation_upper,machine,false,false,false,false,biceps,,arms:1
+cable-curl,Cable Curl,cable curl|cable curls|cable bicep curl,isolation_upper,cable,false,false,false,false,biceps,forearms,arms:1
+bayesian-cable-curl,Bayesian Cable Curl,bayesian curl|bayesian curls|bayesian cable curl,isolation_upper,cable,false,false,false,false,biceps,forearms,arms:1
+high-cable-curl,High Cable Curl,high cable curl|double cable curl,isolation_upper,cable,false,false,false,false,biceps,,arms:1
+spider-curl,Spider Curl,spider curl|spider curls,isolation_upper,dumbbell,false,false,false,true,biceps,,arms:1
+reverse-curl,Reverse Curl,reverse curl|reverse curls|overhand curl,isolation_upper,barbell,false,false,false,false,forearms,biceps,arms:1
+cable-hammer-curl,Cable Hammer Curl,cable hammer curl|rope hammer curl|rope curl,isolation_upper,cable,false,false,false,false,biceps|forearms,,arms:1
+wrist-curl,Wrist Curl,wrist curl|wrist curls,isolation_upper,barbell,false,false,false,false,forearms,,arms:1
+reverse-wrist-curl,Reverse Wrist Curl,reverse wrist curl|reverse wrist curls,isolation_upper,barbell,false,false,false,false,forearms,,arms:1
+zottman-curl,Zottman Curl,zottman|zottman curl|zottman curls,isolation_upper,dumbbell,false,false,false,true,biceps,forearms,arms:1
+barbell-drag-curl,Barbell Drag Curl,drag curl|drag curls,isolation_upper,barbell,false,false,false,false,biceps,,arms:1
+pinwheel-curl,Pinwheel Curl,pinwheel curl|pinwheel curls,isolation_upper,dumbbell,false,false,false,true,biceps|forearms,,arms:1
+cross-body-hammer-curl,Cross-Body Hammer Curl,cross body hammer curl|cross body curl,isolation_upper,dumbbell,false,false,false,true,biceps|forearms,,arms:1
+band-curl,Band Curl,band curl|band curls,isolation_upper,band,false,false,false,false,biceps,forearms,arms:1
+triceps-pushdown,Triceps Pushdown,pushdown|pushdowns|tricep pushdown|triceps pushdown|pressdown|cable pushdown|v bar pushdown,isolation_upper,cable,false,false,false,false,triceps,,arms:1
+rope-pushdown,Rope Pushdown,rope pushdown|rope pushdowns|rope pressdown|triceps rope pushdown,isolation_upper,cable,false,false,false,false,triceps,,arms:1
+overhead-cable-triceps-extension,Overhead Cable Triceps Extension,overhead cable extension|overhead tricep extension|overhead extension|overhead rope extension|cable overhead tricep,isolation_upper,cable,false,false,false,false,triceps,,arms:1
+skull-crusher,Skull Crusher,skulls|skull crusher|skull crushers|skullcrusher|skullcrushers|lying tricep extension|skull,isolation_upper,barbell,false,false,false,false,triceps,,arms:1
+dumbbell-skull-crusher,Dumbbell Skull Crusher,db skull crusher|dumbbell skull crusher|dumbbell lying extension|skullcrusher (dumbbell),isolation_upper,dumbbell,false,false,false,true,triceps,,arms:1
+overhead-dumbbell-triceps-extension,Overhead Dumbbell Triceps Extension,overhead db extension|dumbbell overhead extension|french press|db french press,isolation_upper,dumbbell,false,false,false,false,triceps,,arms:1
+single-arm-overhead-dumbbell-extension,Single-Arm Overhead Dumbbell Extension,single arm tricep extension|one arm overhead extension,isolation_upper,dumbbell,false,false,false,true,triceps,,arms:1
+ez-bar-overhead-triceps-extension,EZ-Bar Overhead Triceps Extension,ez bar overhead extension|overhead ez extension,isolation_upper,barbell,false,false,false,false,triceps,,arms:1
+dumbbell-kickback,Dumbbell Kickback,kickback|kickbacks|tricep kickback|db kickback|dumbbell kickback,isolation_upper,dumbbell,false,false,false,true,triceps,,arms:1
+cable-kickback,Cable Kickback,cable kickback|cable tricep kickback,isolation_upper,cable,false,false,false,false,triceps,,arms:1
+jm-press,JM Press,jm press|jm presses,horizontal_push,barbell,false,false,false,false,triceps,chest,chest:0.5|arms:1
+tate-press,Tate Press,tate press|tate presses,isolation_upper,dumbbell,false,false,false,true,triceps,,arms:1
+machine-triceps-extension,Machine Triceps Extension,machine tricep extension|tricep machine|triceps extension machine|tricep press machine,isolation_upper,machine,false,false,false,false,triceps,,arms:1
+reverse-grip-pushdown,Reverse-Grip Pushdown,reverse grip pushdown|underhand pushdown,isolation_upper,cable,false,false,false,false,triceps,,arms:1
+bodyweight-triceps-extension,Bodyweight Triceps Extension,bodyweight tricep extension|bench tricep extension,isolation_upper,bodyweight,false,true,false,false,triceps,,arms:1
+band-pushdown,Band Pushdown,band pushdown|band tricep extension,isolation_upper,band,false,false,false,false,triceps,,arms:1
+barbell-back-squat,Barbell Back Squat,squat|squats|back squat|bb squat|barbell squat|bb back squat,squat,barbell,false,false,false,false,quads|glutes,adductors|lower_back,back:0.5|quads:1|glutes:1
+barbell-front-squat,Front Squat,front squat|front squats|barbell front squat|fronts,squat,barbell,false,false,false,false,quads,glutes|upper_back|abs,back:0.5|quads:1|glutes:0.5|core:0.5
+goblet-squat,Goblet Squat,goblet squat|goblet squats|goblet|dumbbell goblet squat,squat,dumbbell,false,false,false,false,quads,glutes,quads:1|glutes:0.5
+kettlebell-goblet-squat,Kettlebell Goblet Squat,kb goblet squat|kettlebell goblet squat|kb goblet,squat,kettlebell,false,false,false,false,quads,glutes,quads:1|glutes:0.5
+heel-elevated-goblet-squat,Heel-Elevated Goblet Squat,heel elevated squat|heel elevated goblet squat,squat,dumbbell,false,false,false,false,quads,glutes,quads:1|glutes:0.5
+hack-squat,Hack Squat,hack squat|hack squats,squat,machine,false,false,false,false,quads,glutes,quads:1|glutes:0.5
+pendulum-squat,Pendulum Squat,pendulum squat|pendulum squats,squat,machine,false,false,false,false,quads,glutes,quads:1|glutes:0.5
+smith-squat,Smith Machine Squat,smith squat|smith squats|smith machine squat,squat,machine,false,false,false,false,quads|glutes,adductors,quads:1|glutes:1
+leg-press,Leg Press,leg press|leg presses|45 leg press|leg press machine,squat,machine,false,false,false,false,quads,glutes|adductors,quads:1|glutes:0.5
+single-leg-press,Single-Leg Press,single leg press|one leg press,squat,machine,false,false,false,false,quads,glutes,quads:1|glutes:0.5
+belt-squat,Belt Squat,belt squat|belt squats,squat,machine,false,false,false,false,quads,glutes,quads:1|glutes:0.5
+safety-bar-squat,Safety-Bar Squat,safety bar squat|ssb squat|ssb,squat,barbell,false,false,false,false,quads|glutes,upper_back|adductors,back:0.5|quads:1|glutes:1
+box-squat,Box Squat,box squat|box squats,squat,barbell,false,false,false,false,quads|glutes,adductors|lower_back,back:0.5|quads:1|glutes:1
+zercher-squat,Zercher Squat,zercher squat|zercher,squat,barbell,false,false,false,false,quads,glutes|upper_back|biceps|abs,back:0.5|arms:0.5|quads:1|glutes:0.5|core:0.5
+overhead-squat,Overhead Squat,overhead squat|oh squat,squat,barbell,false,false,false,false,quads|glutes,front_delts|upper_back|abs,back:0.5|shoulders:0.5|quads:1|glutes:1|core:0.5
+sissy-squat,Sissy Squat,sissy squat|sissy squats,squat,bodyweight,false,true,false,false,quads,,quads:1
+pistol-squat,Pistol Squat,pistol squat|pistol|pistols|single leg squat,squat,bodyweight,false,true,false,false,quads,glutes,quads:1|glutes:0.5
+bodyweight-squat,Bodyweight Squat,bodyweight squat|air squat|air squats|bw squat,squat,bodyweight,false,true,false,false,quads,glutes,quads:1|glutes:0.5
+spanish-squat,Spanish Squat,spanish squat|spanish squats,squat,band,false,false,false,false,quads,,quads:1
+band-squat,Band Squat,band squat|band squats,squat,band,false,false,false,false,quads,glutes,quads:1|glutes:0.5
+cossack-squat,Cossack Squat,cossack squat|cossack,squat,bodyweight,false,true,false,false,quads|adductors|glutes,,quads:1|glutes:1
+dumbbell-sumo-squat,Dumbbell Sumo Squat,sumo squat|db sumo squat|dumbbell sumo squat|plie squat,squat,dumbbell,false,false,false,false,quads|glutes|adductors,,quads:1|glutes:1
+leg-extension,Leg Extension,leg ext|leg extension|leg extensions|quad extension,isolation_lower,machine,false,false,false,false,quads,,quads:1
+bulgarian-split-squat,Bulgarian Split Squat,bulgarian|bulgarian split squat|bss|rfess|rear foot elevated split squat,lunge,dumbbell,false,false,false,true,quads|glutes,hamstrings|adductors,quads:1|hamstrings:0.5|glutes:1
+dumbbell-walking-lunge,Dumbbell Walking Lunge,walking lunge|walking lunges|db lunge|dumbbell lunge|lunges|lunge|dumbbell walking lunge,lunge,dumbbell,false,false,false,true,quads|glutes,hamstrings|adductors,quads:1|hamstrings:0.5|glutes:1
+barbell-walking-lunge,Barbell Walking Lunge,barbell lunge|bb lunge|barbell walking lunge,lunge,barbell,false,false,false,false,quads|glutes,hamstrings,quads:1|hamstrings:0.5|glutes:1
+dumbbell-reverse-lunge,Dumbbell Reverse Lunge,reverse lunge|reverse lunges|db reverse lunge,lunge,dumbbell,false,false,false,true,quads|glutes,hamstrings,quads:1|hamstrings:0.5|glutes:1
+barbell-reverse-lunge,Barbell Reverse Lunge,barbell reverse lunge|bb reverse lunge,lunge,barbell,false,false,false,false,quads|glutes,hamstrings,quads:1|hamstrings:0.5|glutes:1
+dumbbell-split-squat,Dumbbell Split Squat,split squat|split squats|stationary lunge|db split squat,lunge,dumbbell,false,false,false,true,quads|glutes,hamstrings,quads:1|hamstrings:0.5|glutes:1
+smith-split-squat,Smith Machine Split Squat,smith split squat|smith lunge,lunge,machine,false,false,false,false,quads|glutes,hamstrings,quads:1|hamstrings:0.5|glutes:1
+dumbbell-step-up,Dumbbell Step-Up,step up|step ups|db step up|dumbbell step up,lunge,dumbbell,false,false,false,true,quads|glutes,hamstrings,quads:1|hamstrings:0.5|glutes:1
+barbell-step-up,Barbell Step-Up,barbell step up|bb step up,lunge,barbell,false,false,false,false,quads|glutes,,quads:1|glutes:1
+bodyweight-lunge,Bodyweight Lunge,bodyweight lunge|bw lunge,lunge,bodyweight,false,true,false,false,quads|glutes,hamstrings,quads:1|hamstrings:0.5|glutes:1
+curtsy-lunge,Curtsy Lunge,curtsy lunge|curtsy lunges,lunge,dumbbell,false,false,false,true,glutes|quads,adductors,quads:1|glutes:1
+lateral-lunge,Lateral Lunge,lateral lunge|side lunge|lateral lunges,lunge,dumbbell,false,false,false,true,quads|glutes|adductors,,quads:1|glutes:1
+box-jump,Box Jump,box jump|box jumps,squat,bodyweight,false,true,false,false,quads|glutes,calves,quads:1|glutes:1|calves:0.5
+cable-glute-kickback,Cable Glute Kickback,glute kickback|cable glute kickback|donkey kick cable,isolation_lower,cable,false,false,false,false,glutes,hamstrings,hamstrings:0.5|glutes:1
+machine-glute-kickback,Machine Glute Kickback,machine glute kickback|glute kickback machine,isolation_lower,machine,false,false,false,false,glutes,,glutes:1
+donkey-kick,Donkey Kick,donkey kick|donkey kicks,isolation_lower,bodyweight,false,true,false,false,glutes,,glutes:1
+frog-pump,Frog Pump,frog pump|frog pumps,isolation_lower,bodyweight,false,true,false,false,glutes,,glutes:1
+hip-abduction,Hip Abduction Machine,hip abduction|abductor machine|abduction machine|machine abduction,isolation_lower,machine,false,false,false,false,abductors,glutes,glutes:1
+hip-adduction,Hip Adduction Machine,hip adduction|adductor machine|adduction machine,isolation_lower,machine,false,false,false,false,adductors,,glutes:1
+cable-hip-abduction,Cable Hip Abduction,cable hip abduction|cable abduction,isolation_lower,cable,false,false,false,false,abductors,glutes,glutes:1
+lateral-band-walk,Lateral Band Walk,band walk|lateral band walk|monster walk,isolation_lower,band,false,false,false,false,abductors|glutes,,glutes:1
+band-clamshell,Band Clamshell,clamshell|clamshells|clam shell,isolation_lower,band,false,false,false,false,abductors|glutes,,glutes:1
+fire-hydrant,Fire Hydrant,fire hydrant|fire hydrants,isolation_lower,bodyweight,false,true,false,false,glutes,abductors,glutes:1
+standing-calf-raise,Standing Calf Raise,calf raises|calf raise|standing calf raise|standing calf raises|calf raise machine,isolation_lower,machine,false,false,false,false,calves,,calves:1
+seated-calf-raise,Seated Calf Raise,seated calf raise|seated calf raises|sitting calf raise,isolation_lower,machine,false,false,false,false,calves,,calves:1
+leg-press-calf-raise,Leg Press Calf Raise,leg press calf raise|leg press calves,isolation_lower,machine,false,false,false,false,calves,,calves:1
+donkey-calf-raise,Donkey Calf Raise,donkey calf raise|donkey calf raises,isolation_lower,machine,false,false,false,false,calves,,calves:1
+dumbbell-calf-raise,Dumbbell Calf Raise,db calf raise|dumbbell calf raise|standing calf raise (dumbbell),isolation_lower,dumbbell,false,false,false,true,calves,,calves:1
+bodyweight-calf-raise,Bodyweight Calf Raise,bodyweight calf raise|bw calf raise,isolation_lower,bodyweight,false,true,false,false,calves,,calves:1
+single-leg-calf-raise,Single-Leg Calf Raise,single leg calf raise|one leg calf raise,isolation_lower,bodyweight,false,true,false,false,calves,,calves:1
+band-calf-raise,Band Calf Raise,band calf raise|band calf raises,isolation_lower,band,false,false,false,false,calves,,calves:1
+plank,Plank,plank|planks|front plank,core,bodyweight,true,true,false,false,abs,obliques,core:1
+side-plank,Side Plank,side plank|side planks,core,bodyweight,true,true,false,false,obliques,abs,core:1
+weighted-plank,Weighted Plank,weighted plank|weighted planks,core,bodyweight,true,true,false,false,abs,obliques,core:1
+dead-bug,Dead Bug,dead bug|dead bugs,core,bodyweight,false,true,false,false,abs,,core:1
+bird-dog,Bird Dog,bird dog|bird dogs,core,bodyweight,false,true,false,false,abs|lower_back,glutes,back:1|glutes:0.5|core:1
+hanging-leg-raise,Hanging Leg Raise,hanging leg raise|hanging leg raises,core,bodyweight,false,true,false,false,abs,obliques,core:1
+toes-to-bar,Toes-to-Bar,toes to bar|t2b|toe to bar,core,bodyweight,false,true,false,false,abs,obliques|lats,back:0.5|core:1
+lying-leg-raise,Lying Leg Raise,lying leg raise|floor leg raise|leg raise|leg raises,core,bodyweight,false,true,false,false,abs,,core:1
+hanging-knee-raise,Hanging Knee Raise,hanging knee raise|knee raise,core,bodyweight,false,true,false,false,abs,,core:1
+captains-chair-leg-raise,Captain's Chair Leg Raise,captains chair|captain chair leg raise|roman chair leg raise,core,bodyweight,false,true,false,false,abs,,core:1
+cable-crunch,Cable Crunch,cable crunch|cable crunches,core,cable,false,false,false,false,abs,,core:1
+ab-wheel-rollout,Ab Wheel Rollout,ab wheel|rollout|rollouts|ab wheel rollout,core,bodyweight,false,true,false,false,abs,,core:1
+crunch,Crunch,crunch|crunches,core,bodyweight,false,true,false,false,abs,,core:1
+sit-up,Sit-Up,sit up|sit ups|situp|situps,core,bodyweight,false,true,false,false,abs,,core:1
+decline-sit-up,Decline Sit-Up,decline sit up|decline situp|decline sit ups,core,bodyweight,false,true,false,false,abs,,core:1
+bicycle-crunch,Bicycle Crunch,bicycle crunch|bicycle crunches|bicycles,core,bodyweight,false,true,false,false,abs|obliques,,core:1
+russian-twist,Russian Twist,russian twist|russian twists,core,bodyweight,false,true,false,false,obliques,abs,core:1
+pallof-press,Pallof Press,pallof|pallof press|pallof presses,core,cable,false,false,false,false,obliques,abs,core:1
+band-pallof-press,Band Pallof Press,band pallof|band pallof press,core,band,false,false,false,false,obliques,abs,core:1
+cable-woodchop,Cable Woodchop,woodchop|wood chop|cable woodchop|woodchopper,core,cable,false,false,false,false,obliques,abs,core:1
+mountain-climber,Mountain Climber,mountain climber|mountain climbers,core,bodyweight,false,true,false,false,abs,quads,quads:0.5|core:1
+v-up,V-Up,v up|v ups,core,bodyweight,false,true,false,false,abs,,core:1
+reverse-crunch,Reverse Crunch,reverse crunch|reverse crunches,core,bodyweight,false,true,false,false,abs,,core:1
+ab-crunch-machine,Ab Crunch Machine,ab machine|ab crunch machine|crunch machine,core,machine,false,false,false,false,abs,,core:1
+dumbbell-side-bend,Dumbbell Side Bend,side bend|side bends|db side bend|dumbbell side bend,core,dumbbell,false,false,false,true,obliques,,core:1
+dragon-flag,Dragon Flag,dragon flag|dragon flags,core,bodyweight,false,true,false,false,abs,,core:1
+hollow-hold,Hollow Hold,hollow hold|hollow body hold,core,bodyweight,true,true,false,false,abs,,core:1
+copenhagen-plank,Copenhagen Plank,copenhagen plank|copenhagen,core,bodyweight,true,true,false,false,adductors,obliques|abs,glutes:1|core:0.5
+hanging-windshield-wiper,Hanging Windshield Wiper,windshield wiper|windshield wipers,core,bodyweight,false,true,false,false,obliques,abs,core:1
+landmine-rotation,Landmine Rotation,landmine rotation|landmine twist,core,barbell,false,false,false,false,obliques,abs,core:1
+dead-hang,Dead Hang,dead hang|dead hangs|bar hang,carry,bodyweight,true,true,false,false,forearms,lats|abs,back:0.5|arms:1|core:0.5
+farmer-carry,Farmer Carry,farmer carry|farmers walk|farmer walk|farmers carry,carry,dumbbell,false,false,false,true,forearms|traps,abs|upper_back|quads,back:1|arms:1|quads:0.5|core:0.5
+suitcase-carry,Suitcase Carry,suitcase carry|suitcase walk,carry,dumbbell,false,false,false,false,obliques|forearms,traps|abs,back:0.5|arms:1|core:1
+overhead-carry,Overhead Carry,overhead carry|overhead walk,carry,dumbbell,false,false,false,true,front_delts|traps,abs|triceps,back:1|shoulders:1|arms:0.5|core:0.5
+waiter-walk,Waiter Walk,waiter walk|waiter carry,carry,dumbbell,false,false,false,false,front_delts,abs|traps,back:0.5|shoulders:1|core:0.5
+kettlebell-farmer-carry,Kettlebell Farmer Carry,kb farmer carry|kettlebell farmer walk,carry,kettlebell,false,false,false,false,forearms|traps,abs,back:1|arms:1|core:0.5
+kettlebell-thruster,Kettlebell Thruster,kb thruster|kettlebell thruster,squat,kettlebell,false,false,false,false,quads|front_delts,glutes|triceps,shoulders:1|arms:0.5|quads:1|glutes:0.5
+barbell-thruster,Barbell Thruster,thruster|thrusters|barbell thruster,squat,barbell,false,false,false,false,quads|front_delts,glutes|triceps,shoulders:1|arms:0.5|quads:1|glutes:0.5
+dumbbell-thruster,Dumbbell Thruster,db thruster|dumbbell thruster,squat,dumbbell,false,false,false,true,quads|front_delts,glutes|triceps,shoulders:1|arms:0.5|quads:1|glutes:0.5
+turkish-get-up,Turkish Get-Up,tgu|turkish get up|turkish getup|kettlebell get up,core,kettlebell,false,false,false,false,front_delts|abs|glutes,quads|obliques|triceps,shoulders:1|arms:0.5|quads:0.5|glutes:1|core:1
+kettlebell-halo,Kettlebell Halo,halo|kb halo|kettlebell halo,core,kettlebell,false,false,false,false,obliques|front_delts,abs,shoulders:1|core:1
+kettlebell-windmill,Kettlebell Windmill,windmill|kb windmill|kettlebell windmill,core,kettlebell,false,false,false,false,obliques|hamstrings,glutes|front_delts,shoulders:0.5|hamstrings:1|glutes:0.5|core:1
+treadmill,Treadmill,treadmill|tread mill|running|jog|run,cardio,other,false,false,false,false,,,
+incline-walk,Incline Walk,incline walk|incline treadmill|treadmill incline|walking incline,cardio,other,false,false,false,false,,,
+stationary-bike,Stationary Bike,bike|exercise bike|stationary bike|cycling,cardio,other,false,false,false,false,,,
+air-bike,Air Bike,air bike|assault bike|echo bike|fan bike,cardio,other,false,false,false,false,,,
+rower,Rower,rower|rowing machine|erg|rowing erg|rowing|row erg,cardio,other,false,false,false,false,,,
+stair-climber,Stair Climber,stair climber|stairmaster|stair master|stairs|stair climbers|stair machine,cardio,other,false,false,false,false,,,
+elliptical,Elliptical,elliptical|elliptical trainer|elliptical machine,cardio,other,false,false,false,false,,,
+human-flag,Human Flag,human flag|flag pole|flagpole|side lever|flag hold|human flag hold,core,bodyweight,true,true,false,false,obliques|lats|side_delts,abs|forearms|triceps,back:1|shoulders:1|arms:0.5|core:1
+front-lever,Front Lever,front lever|front lever hold|tuck front lever|straddle front lever,horizontal_pull,bodyweight,true,true,false,false,lats|abs,upper_back|rear_delts|forearms,back:1|shoulders:0.5|arms:0.5|core:1
+back-lever,Back Lever,back lever|back lever hold,horizontal_push,bodyweight,true,true,false,false,chest|front_delts|biceps,abs|lower_back,chest:1|back:0.5|shoulders:1|arms:1|core:0.5
+l-sit,L-Sit,l-sit|l sit|lsit|floor l-sit|parallettes l-sit|hanging l-sit,core,bodyweight,true,true,false,false,abs|quads,triceps|front_delts,shoulders:0.5|arms:0.5|quads:1|core:1
+planche,Planche,planche|planche hold|tuck planche|straddle planche|full planche,horizontal_push,bodyweight,true,true,false,false,front_delts|chest,triceps|abs,chest:1|shoulders:1|arms:0.5|core:0.5
+handstand-hold,Handstand Hold,handstand hold|wall handstand|wall handstand hold|freestanding handstand|handstand,vertical_push,bodyweight,true,true,false,false,front_delts|side_delts|triceps,abs|upper_back,back:0.5|shoulders:1|arms:1|core:0.5
+archer-push-up,Archer Push-Up,archer push-up|archer pushup|archer push up|archer pushups,horizontal_push,bodyweight,false,true,false,false,chest|triceps,front_delts|abs,chest:1|shoulders:0.5|arms:1|core:0.5
+one-arm-push-up,One-Arm Push-Up,one-arm push-up|one arm pushup|one arm push up|single arm pushup|single-arm push-up,horizontal_push,bodyweight,false,true,false,false,chest|triceps,front_delts|obliques|abs,chest:1|shoulders:0.5|arms:1|core:0.5
+skin-the-cat,Skin the Cat,skin the cat|german hang,vertical_pull,bodyweight,false,true,false,false,lats|abs,rear_delts|forearms,back:1|shoulders:0.5|arms:0.5|core:1
+typewriter-pull-up,Typewriter Pull-Up,typewriter pull-up|typewriter pullup|archer pull-up|archer pullup,vertical_pull,bodyweight,false,true,false,false,lats|biceps,upper_back|forearms,back:1|arms:1

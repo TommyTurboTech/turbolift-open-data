@@ -1,0 +1,36 @@
+name,platforms,free_plan,free_limit,monthly_usd_low,monthly_usd_high,yearly_usd,lifetime_usd,account_required,source_url,source_type,checked_date
+FitNotes,"Android phone, tablet, desktop",free,"The whole app, no ads",0,0,0,0,Not required,https://play.google.com/store/apps/details?id=com.github.jamesgay.fitnotes&hl=en_US,Google Play listing,2026-12-22
+PlateMath,"iOS, Android, Apple Watch, WearOS",free,"Plate calculator, warm-up sets and one workout plan with full logging",2.99,2.99,19.99,49.99,Not required,https://platemath.org/,Vendor site,2026-12-22
+Hevy,"iOS, Android, Apple Watch, WearOS, web",free,"Unlimited logs, 4 routines, 7 custom exercises, 3 months of graphs",2.99,3.99,23.99,74.99,For sync,https://apps.apple.com/us/app/hevy-workout-tracker-gym-log/id1458862350,App Store listing,2026-12-26
+Liftin',"iPhone, iPad, Mac, Apple Watch",free,Up to 5 workouts a month,2.99,2.99,24.99,99.99,,https://apps.apple.com/us/app/liftin-gym-workout-tracker/id1445041669,App Store listing,2026-12-22
+GymAdapt,"iOS, Android",free,"Unlimited workouts and logging, 2 AI plans a month, no time limit",5.99,5.99,29.99,59.99,,https://gymadapt.com/,Vendor site,2026-12-22
+KeyLifts,"iOS, Android",trial,"First 4 completed workouts, with unlimited saved templates",4.99,4.99,29.99,99.99,,https://keylifts.com/product,Vendor site,2026-12-22
+Strong,"iPhone, Android, Apple Watch, WearOS",free,"Unlimited workouts, 3 custom routines",4.99,4.99,29.99,99.99,For sync,https://apps.apple.com/us/app/strong-workout-tracker-gym-log/id464254577,App Store listing,2026-12-22
+GymRats,"iOS, Android",free,"Ad-supported, up to 2 active groups, workout logging and challenge rankings",3.99,3.99,32.99,,Required,https://www.gymrats.app/pricing,Vendor site,2026-12-22
+Gym Note Plus,iOS,free,"Note translation up to 2,000 characters, 100 templates, CSV and TXT export",4.99,4.99,39.99,99.99,,https://gymnoteplus.com/,Vendor site,2026-12-22
+Liftosaur,"iOS, Android, web",free,"Program editor, logging, history import and export",4.99,4.99,39.99,99.99,Not required,https://apps.apple.com/us/app/liftosaur-scriptable-workouts/id1661880849,App Store listing,2026-12-22
+Via Fortis,"iOS, Android web app",free,"Core logging, 1-month body map, 3-month e1RM charts, 5 presets, full data export",4.99,4.99,39.99,,,https://apps.apple.com/us/app/via-fortis-muscle-heat-map/id6762152103,App Store listing,2026-12-26
+SayLift,"iPhone, Android",free,"Manual logging, barcode scan and 3 voice workouts",,,49.99,,Not required,https://saylift.app/best/voice-workout-logging-app,Vendor site,2026-12-22
+Turbolift,"Installable web app for iPhone, Android and desktop",free,"Unlimited logging, no routine cap, CSV import and export. Pro tools run free for 1 smart session and 2 offline voice logs",7.99,7.99,49.99,,Not required,https://getturbolift.com/,Vendor site,2026-12-22
+Boostcamp,"iOS, Android",free,"14,000+ programs, full tracker, custom builder with no cap, 10 plate calculator uses",14.99,14.99,59.99,,,https://www.boostcamp.app/pro,Vendor site,2026-12-22
+Hey Trainer,iOS,trial,7 days with a free account,9.99,9.99,59.99,,,https://apps.apple.com/us/app/hey-trainer-voice-workout-log/id6778608633,App Store listing,2026-12-22
+Setgraph,iOS,free,Download; the listing does not state the limits,9.99,9.99,59.99,199.99,,https://apps.apple.com/us/app/setgraph-gym-workout-tracker/id1209781676,App Store listing,2026-12-22
+StrongLifts 5x5,"iOS, Android",trial,"7 days on the yearly plan, then a subscription is required",11.99,11.99,59.99,,,https://apps.apple.com/us/app/stronglifts-5x5-workout-plan/id488580022,App Store listing,2026-12-22
+JEFIT,"iOS, Android",free,Workout tracker and planner; Elite adds advanced tools,12.99,12.99,69.99,,Required,https://apps.apple.com/us/app/jefit-workout-plan-gym-tracker/id449810000,App Store listing,2026-12-22
+SensAI,iOS,free,"After 7 days of Premium, with a weekly Coach allowance",6.99,6.99,69.99,,,https://apps.apple.com/us/app/sensai-workout-planner/id6738963099,App Store listing,2026-12-22
+MacroFactor Workouts,"iOS (Watch beta), Android",trial,7 days,11.99,11.99,71.99,,Required,https://macrofactor.com/workouts/price/,Vendor site,2026-12-22
+Alpha Progression,"iOS, Android",free,"Logging with your own plans, no workout limit, no ads",12.99,12.99,79.99,,Not required,https://alphaprogression.com/en/fact-sheet,Vendor site,2026-12-26
+MyLift,"iOS, Android",trial,7 days,19.99,19.99,79.99,,Required,https://www.myliftapp.com/,Vendor site,2026-12-22
+Fitbod,"iOS, Android, web",trial,"7 days, then a subscription is required to log",15.99,15.99,95.99,,Required,https://help.fitbod.me/hc/en-us/articles/360004904714-How-to-Subscribe-to-Fitbod,Vendor site,2026-12-26
+PRzilla,"iOS, Android",free,"Training log, interval timers and 3 saved templates",9.99,9.99,95.99,,,https://apps.apple.com/us/app/przilla-wod-fitness-log/id6758307458,App Store listing,2026-12-22
+btwb,"iOS, Android, web",trial,7 days for individuals,9.99,9.99,99,,Required,https://btwb.com/,Vendor site,2026-12-22
+Bevel,"iOS, Apple Watch",free,Core app with Strength Builder; Pro is an optional upgrade,14.99,14.99,99.99,,Required,https://apps.apple.com/us/app/bevel-ai-health-coach/id6456176249,App Store listing,2026-12-22
+StrengthLog,"iOS, Android",free,"Unlimited workouts and custom exercises, your own routines, plate calculator, rest timer",16.9,16.9,109,,,https://apps.apple.com/us/app/strengthlog-workout-tracker/id1434229662,App Store listing,2026-12-22
+TrainingPeaks,"iOS, Android, web",free,Basic plan with workout logging and device sync,19.95,19.95,134.99,,Required,https://www.trainingpeaks.com/pricing/for-athletes/,Vendor site,2026-12-22
+Ladder,iOS,trial,7 days,29.99,29.99,179.99,,Required,https://apps.apple.com/us/app/ladder-strength-training-plans/id1502936453,App Store listing,2026-12-22
+RP Hypertrophy,"iOS, Android, web",none,A subscription is required,34.99,34.99,299.99,,Required,https://rpstrength.com/pages/hypertrophy-app,Vendor site,2026-12-22
+ForgeFit,"iOS, Android",free,"Download and basic use; AI coaching, custom plans and meal logging need Premium",4.99,4.99,,24.99,Required,https://www.forgefitapp.com/,Vendor site,2026-12-22
+Setter,"iOS, Apple Watch",trial,"14 days with every feature, then a one-time purchase",,,,4.99,Not required,https://setter.fit/,Vendor site,2026-12-22
+SOFLETE,"iOS, Apple Watch, Android",trial,14 days on the monthly plan,34,34,,,Required,https://soflete.com/products/all-access,Vendor site,2026-12-22
+Split,iOS,free,"The whole app, no in-app purchases listed",0,0,,,,https://apps.apple.com/us/app/split-workout-tracking/id6757720410,App Store listing,2026-12-22
+Strive Gym Log,"iOS, Android",free,"Unlimited routines, full history, charts and auto-progression, no ads",,,,,,https://strive-workout.com/,Vendor site,2026-12-22
